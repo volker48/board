@@ -1,0 +1,474 @@
+{
+  "skills": {
+    "architect": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "2434b8a8e632239ff5d7c80257b2d9d09d3b2976d8889dd7d82d1e72efe9ab80",
+      "skillPath": "plugins/mcstack/skills/architect/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "arena": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "d91e6dc4a6719f564d39a980f1b2ec985f4157549530ffa989a143531b420e14",
+      "skillPath": "plugins/mcstack/skills/arena/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "automate-me": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "58d442b2b7b7cd075c3deb273223810b7e8859683740e8b34f18b361974c8aea",
+      "skillPath": "plugins/mcstack/skills/automate-me/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "bde-help": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "d554cec5a8f467430f15a599a2525d910e4d4e3dc62ae6fcf23725066fdb44ce",
+      "skillPath": "plugins/mcstack/skills/bde-help/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "bde-mode": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "1fa29ef951ba291971a6ceeda879a31ba68b0659c2b8b6c61acbd6354fc510d2",
+      "skillPath": "plugins/mcstack/skills/bde-mode/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "be-ambitious": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "b5f601577f3500c3c6ea6055aad5125471e0dacf1a508470c70d6192dc5aaaf8",
+      "skillPath": "plugins/mcstack/skills/be-ambitious/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "benchmark-checklist": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "2eaf797ecf11c132329a252ab286cdebbd4c83277910eecf260cc6b28f2a3162",
+      "skillPath": "plugins/mcstack/skills/benchmark-checklist/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "blast-radius": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "83927611fb04217ba6855e2bf40f9401de4819031f18f331426e72312e2aa562",
+      "skillPath": "plugins/mcstack/skills/blast-radius/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "bro": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "f20a76d629ff552e85205507bcab051cc33667943f2c5bb5879b0475f26c7429",
+      "skillPath": "plugins/mcstack/skills/bro/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "build-port-comparator": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "93d41804ad9b16e8125c2f34fc576479efe419ad4b7fe52701c4133d3812c1b2",
+      "skillPath": "plugins/mcstack/skills/build-port-comparator/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "correct": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "63f55b279f1298d3cabe91999063920cdc2a2f16a671cb8fbd87ddecc7fde216",
+      "skillPath": "plugins/mcstack/skills/correct/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "create-formal-verification-skill": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "b32978da5bce95c75daa82e65d4c1a63feb41bbef581b07dc26062460ce6bb6b",
+      "skillPath": "plugins/mcstack/skills/create-formal-verification-skill/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "create-verification-skill": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "59712b04404a586b5d0b44b9b85786f360c6703d9ac7d42979402216497a4157",
+      "skillPath": "plugins/mcstack/skills/create-verification-skill/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "define-port-contract": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "b8bffd3a0c39eb564abfa80223edc5c4d473ffe45462b3a4f588f4948d0f05f8",
+      "skillPath": "plugins/mcstack/skills/define-port-contract/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "figure-it-out": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "0c943882049899dd46f65576cccba52c13a816ef57860ea4819e591560a95107",
+      "skillPath": "plugins/mcstack/skills/figure-it-out/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "first-principles-challenge": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "d75651c8dfcd0baba941ee75a22db9201647c11f90f6ab62f36c3320c9e00f21",
+      "skillPath": "plugins/mcstack/skills/first-principles-challenge/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "how": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "94ad0f79c1c14ebec1c44d688a615abf01f0ce5e1be7332ab0222213d8625084",
+      "skillPath": "plugins/mcstack/skills/how/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "in-your-own-words": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "eaacabc9a2c7a1a674334a4e01e5900a6f7a764d405237ce17d4e4200cf528be",
+      "skillPath": "plugins/mcstack/skills/in-your-own-words/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "interrogate": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "07868d4611a4981d3b663f9d763c762c9349f027c98014727f666f72c5623ff1",
+      "skillPath": "plugins/mcstack/skills/interrogate/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "ketchup": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "2e5f8b979837bc258bc5ad947973aa62ce967b2f6bdebacc48951e83dadd1a4d",
+      "skillPath": "plugins/mcstack/skills/ketchup/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "ketchup-video": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "9253ff023e8bd0391d5ca2b418b08ec23b1d5a1cee4dd232d2b04cb204d1ecb4",
+      "skillPath": "plugins/mcstack/skills/ketchup-video/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "maintain-formal-verification-skill": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "10c850aa0b1db151e2b196428c0166bebbb0ae307032d71bf1cadc82eb93e669",
+      "skillPath": "plugins/mcstack/skills/maintain-formal-verification-skill/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "maintain-verification-skill": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "4724d957f33e39fb2f674f78e7a736e6cf2dbf9be9865aab7460f32e7dcb96e0",
+      "skillPath": "plugins/mcstack/skills/maintain-verification-skill/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "no-comments": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "e28d7c6fb0aa6aa08d356eb00bc0f90009f68747ef6363c75dce3e4af835bd93",
+      "skillPath": "plugins/mcstack/skills/no-comments/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "port-rust-slice": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "374b2f4e913a74994c090068d6232db2a0e30dd75fc0598b336f22a46454f01a",
+      "skillPath": "plugins/mcstack/skills/port-rust-slice/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-attack-the-premise": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "3973dbb759180437ce0e006c68cc752dd72f4af23cd8117c2f283297fc3fd17c",
+      "skillPath": "plugins/mcstack/skills/principle-attack-the-premise/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-boundary-discipline": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "789a6c2f7d6b938f0830e8292073cb974f5bc7009f253e2c589a0d039a87b090",
+      "skillPath": "plugins/mcstack/skills/principle-boundary-discipline/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-build-the-lever": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "b421b8a71bd87599bf5946031c10923ef301a99206bd52be83e50ad81e315fe6",
+      "skillPath": "plugins/mcstack/skills/principle-build-the-lever/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-encode-lessons-in-structure": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "e4b02241a1dbe7c95d6bfe78a2c9da8fb545fba6d34038e65d6b8cc4ed9140e7",
+      "skillPath": "plugins/mcstack/skills/principle-encode-lessons-in-structure/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-exhaust-the-design-space": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "223970dbf26021ca33726e793017dbbeac919edfbd6873d5e9d5eff2babb9bec",
+      "skillPath": "plugins/mcstack/skills/principle-exhaust-the-design-space/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-experience-first": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "7e4608c81af0efa3aaa472ae90d6bb790db47d4678419f0fdda75f81f451a520",
+      "skillPath": "plugins/mcstack/skills/principle-experience-first/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-explain-the-number": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "0d7e9b2b6958d7ff5c229bea9915d47271607ede5171a062964d56c30b017975",
+      "skillPath": "plugins/mcstack/skills/principle-explain-the-number/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-fix-root-causes": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "c31d668cf42fe84a8102ea40ffd893bbf29f8fadb8932a896728d143d99e61aa",
+      "skillPath": "plugins/mcstack/skills/principle-fix-root-causes/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-foundational-thinking": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "08efbf612b342bcd3ec27d543cec08bb79604f771befb6456da2eaff013da4f6",
+      "skillPath": "plugins/mcstack/skills/principle-foundational-thinking/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-guard-the-context-window": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "d0b6808ab070ab9d020c718687d3f96324833144537d1e635762c90861fe8821",
+      "skillPath": "plugins/mcstack/skills/principle-guard-the-context-window/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-laziness-protocol": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "23fb5314b8b2bfb6c2b783892e791aca6c59c69313b714eecc11704e4a2d38cb",
+      "skillPath": "plugins/mcstack/skills/principle-laziness-protocol/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-make-operations-idempotent": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "385a661c7b3962ff7e03a14ef16d8bd9a64dbea9f349c8368d31612e13681588",
+      "skillPath": "plugins/mcstack/skills/principle-make-operations-idempotent/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-migrate-callers-then-delete-legacy-apis": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "23afe0ad1c7daa04d8dd306be2f132809dfb18fa7b783d85f749fe83b71d8784",
+      "skillPath": "plugins/mcstack/skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-minimize-reader-load": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "7f622bdbafaf5392e288194b8807e6a2f85c6efc562d47af4dc5407c4030c8b8",
+      "skillPath": "plugins/mcstack/skills/principle-minimize-reader-load/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-model-the-domain": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "d17d79567f7ded380939230a694b586b0f2a2e0121d1db3aab5dead77e785f76",
+      "skillPath": "plugins/mcstack/skills/principle-model-the-domain/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-never-block-on-the-human": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "ab707816f6a0d48148bff1d7e27c56d76b23ef77fe642c094fbb7812e00474d7",
+      "skillPath": "plugins/mcstack/skills/principle-never-block-on-the-human/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-outcome-oriented-execution": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "684e3f3887348aed42daa9e51cee47009c84187569c55f3365d16cfef070ff24",
+      "skillPath": "plugins/mcstack/skills/principle-outcome-oriented-execution/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-prove-it-works": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "0429fc6fad74a95d594fc21ac8d859a571705ba51303c05880d9bd0eafb44adb",
+      "skillPath": "plugins/mcstack/skills/principle-prove-it-works/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-redesign-from-first-principles": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "c6b2348402c9c1a4d3b43ab695ad8dbb6a92b19e02e08f6395146ab9b1b61ce9",
+      "skillPath": "plugins/mcstack/skills/principle-redesign-from-first-principles/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-separate-before-serializing-shared-state": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "249a412c63e343c56887d582a68024a19da5531d6381f062c16c6d90230d73c3",
+      "skillPath": "plugins/mcstack/skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-sequence-verifiable-units": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "f23438862b79a8651b8c5bbfec631ce7d4263ef729a7885fa8a93bd43374b638",
+      "skillPath": "plugins/mcstack/skills/principle-sequence-verifiable-units/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-subtract-before-you-add": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "97e61b7e5e8fa4aa1673b1d1d3a5508f5f36cc2f888866caf68992469569171e",
+      "skillPath": "plugins/mcstack/skills/principle-subtract-before-you-add/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-test-behavior-not-implementation": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "51fef59c544f3ae961919dce0acc8790256e05fbf04fec8f4aa7a8e21d5fd81a",
+      "skillPath": "plugins/mcstack/skills/principle-test-behavior-not-implementation/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "principle-type-system-discipline": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "835538f784c0c5b1cb64b84489148b926c55934bdd92229a424df6d4069d7765",
+      "skillPath": "plugins/mcstack/skills/principle-type-system-discipline/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "recall": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "26073376828d645c723313bfbd8b59ae225815acc4b57a123b8bbfc52690bce7",
+      "skillPath": "plugins/mcstack/skills/recall/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "reflect": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "a592a8a03aa9c76fb0e087879260f84f11e28582950b6b470d001f5284356f40",
+      "skillPath": "plugins/mcstack/skills/reflect/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "retro": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "2c7e6275c3c58d4111f954c2f3191195441071d24d372ca9a9144f7f59f9a737",
+      "skillPath": "plugins/mcstack/skills/retro/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "roll-out-rust-slice": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "d27c1f9177a8752811b71bc868902e3187108fafa2cdd1ea91c0a193042e586d",
+      "skillPath": "plugins/mcstack/skills/roll-out-rust-slice/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "setup-mcstack": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "ee42925544e636e6de81d619926670ffc3716f9f42ac701bdc3cf048da48c7fb",
+      "skillPath": "plugins/mcstack/skills/setup-mcstack/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "sharpen": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "c119c01bcec1578cd29dd4a77df24da0530fd9224198dedacc36ddb2152c1663",
+      "skillPath": "plugins/mcstack/skills/sharpen/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "ship-it": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "a4ad552197a458834c0e504499a15f8a796af1aa732d3862c68b4741e1dd31e7",
+      "skillPath": "plugins/mcstack/skills/ship-it/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "show-me": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "efe906770558a14e36d28d545f0fd84cdcce07a04dd2de6eceefe60ca9bb68a9",
+      "skillPath": "plugins/mcstack/skills/show-me/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "show-me-your-work": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "89e557f261dad84fc972b897f7e1f0f512d63c4326bf8498e3868f215331a159",
+      "skillPath": "plugins/mcstack/skills/show-me-your-work/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "statechart": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "0406e424d1e6b08ec1add024d141221b1830425b6e4b71731c4e74768796c7fd",
+      "skillPath": "plugins/mcstack/skills/statechart/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "swarm": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "144f4b3dd744199ee150bc66dfa5a05870ef6e4b7f62359b9ccca4180f9348d5",
+      "skillPath": "plugins/mcstack/skills/swarm/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "tdd": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "c88ebf09cd7df89476eca9afb62748d73ca00346cfb044852c0bbb4066e78e27",
+      "skillPath": "plugins/mcstack/skills/tdd/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "teach": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "88a29513cb56b918a66d704ced93a21a5dae64a794b1ba4c8da800285646b614",
+      "skillPath": "plugins/mcstack/skills/teach/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "technical-writing": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "1863cdf897424614dbd6a4b63841850fe806d59e842c4083efa178e01b72003e",
+      "skillPath": "plugins/mcstack/skills/technical-writing/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "typescript-best-practices": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "fb35e49d1b6a48fa42d81fff0e4e9834b8f98e0ebcf188203680f1f4265df690",
+      "skillPath": "plugins/mcstack/skills/typescript-best-practices/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "unslop": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "204151f4d5cb9adf24f81e4b4f4142b91077d332e71c78511ce7a6a6083660da",
+      "skillPath": "plugins/mcstack/skills/unslop/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "verify-rust-port": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "b0c3ebb10ad98bc11ea995a5bcb7005fe057527b2b981542123cfc5e62c914de",
+      "skillPath": "plugins/mcstack/skills/verify-rust-port/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    },
+    "why": {
+      "commit": "d7912c9ae6e2cc51dbc036f05f159cee86355f7b",
+      "computedHash": "f17b7d69e1ea382bace0f4ed0807aee0ebee094cb935f106cb202937eb936cd1",
+      "skillPath": "plugins/mcstack/skills/why/SKILL.md",
+      "source": "volker48/mcstack",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
